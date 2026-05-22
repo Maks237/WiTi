@@ -1,0 +1,7 @@
+services:
+  tardiness-mpi:
+    build: .
+    image: tardiness-mpi
+    volumes:
+      - ./results:/app/results
+    command: bash run_experiment.sh

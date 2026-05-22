@@ -1,0 +1,7 @@
+results
+*.exe
+*.o
+program
+.git
+.vs
+.vscode
